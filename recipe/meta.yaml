@@ -3,7 +3,7 @@
 
 package:
   name: r-ckmeans.1d.dp
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 187bb067505e1c9693100aa974e4104eb4d852536bd4abc5950c1a922b95e32f
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
